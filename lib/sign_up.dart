@@ -88,7 +88,7 @@ class SignUp extends StatelessWidget {
               ),
               SizedBox(height: 28),
               Container(
-                child: Text('Sign up'),
+                child: Text('Sign up', style: TextStyle(color: Colors.white)),
                 decoration: BoxDecoration(
                   color: Color(0xff53b175),
                   borderRadius: BorderRadius.circular(19),
